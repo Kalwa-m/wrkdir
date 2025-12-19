@@ -1,0 +1,432 @@
+C:/Users/Avantika Gupta/Downloads/FolderParseTemp/pgvcl\ATGJBOD0388TVL_2025-09-30.pdf
+C:/Users/Avantika Gupta/Downloads/FolderParseTemp/pgvcl\ATGJBVN0385TVL.pdf
+C:/Users/Avantika Gupta/Downloads/FolderParseTemp/pgvcl\ATGJDDK0373TVL_2025-11-20.pdf
+pgvcl\ATGJBOD0388TVL_2025-09-30.pdf
+'pages' argument isn't specified.Will extract only from page 1 by default.
+Consumer No.:  37901071362
+Bill Date:  None
+consumer_no : 37901071362
+BillDate : None
+pgvcl\ATGJBVN0385TVL.pdf
+'pages' argument isn't specified.Will extract only from page 1 by default.
+Consumer No.:  36708609754
+Bill Date:  2025-09-05
+consumer_no : 36708609754
+BillDate : 2025-09-05
+Account Id 36708609754 matched in db
+Download needed :  NO
+C:/Users/Avantika Gupta/Downloads/FolderParseTemp/pgvcl/ATGJBVN0385TVL-2025-09-05.pdf
+None
+https://telecomimages.s3.ap-south-1.amazonaws.com/EB_Bill/2025/Sep/ATGJBVN0385TVL-2025-09-05.pdf
+pdf type 0
+Consumer No.:  36708609754
+Bill No:  None
+Bill Date:  2025-09-05
+Due Date:  2025-09-15
+Tariff:  NRGP
+Load:  5.00
+End Reading:  43968
+Start Reading:  40487
+Fixed Charges:  500.0
+Energy Charges:  15142.35
+Meter No.  AVON-5277691
+Adjustment Amount:  0.00
+Theft Arrears:  0.0
+Litgation Arrears:  None
+Fuel Charges:  8006.30
+Electricity Duty: 4729.73
+Current Bill: 28378.38
+Total Payment After Due Date 28378.38
+Total Payment Before Due Date:  28378.38
+GOv Subsidy:  0.0
+MF:  None
+Total Consumption:  3481
+Max Demand: 5.30
+Minimum Charges:  None
+Reactive Charges: 0.0
+Fuse Charges:  0.0
+Other Charges:  0.0
+Address:  None
+Arrears : None
+Total Amoount:  None
+Meter Start reading date: 2025-09-05
+DB Billing_End_Date:  2025-09-05
+Bills Days: 0
+Bill Month : 0
+Billing Month 9
+'DataFrame' object has no attribute 'append'
+'NoneType' object has no attribute 'append'
+Parsing Done Successfully
+site_id: 60085
+current_bill_amount: 28378.38
+bill_due_date: '2025-09-15'
+bill_date: '2025-09-05'
+last_paid_amount: None
+last_paid_date: 'None'
+total_payable_amount: 28378.38
+path: 'EB_Bill/2025/Sep/ATGJBVN0385TVL-2025-09-05.pdf'
+book_no: 'None'
+division: 'None'
+consumer_id: '36708609754'
+meter_no: ' AVON-5277691'
+invoice_no: 'None'
+connected_load: '5.00'
+meter_reading_start_date: '2025-09-05'
+meter_reading_end_date: '2025-09-05'
+KWH_reading_old: 40487
+KVAH_reading_old: 0
+KWH_reading_new: 43968
+KVAH_reading_new: 0
+consumed_KWH: 3481
+consumed_KVAH: 0
+disconnection_date: 'None'
+energy_charges: 15142.35
+fixed_charges: 500.0
+demand_charges: None
+electricity_duty: 4729.73
+total_arrear: None
+other_due: None
+rebate: 0
+receipt_no: 'None'
+multiplying_factor: None
+power_factor: None
+billing_month: 0
+address: 'Survey No 128Plot no 8'
+connection_no: 'None'
+kcc_no: 'None'
+sc_no: 'None'
+billing_type: 'MU'
+actual_demand: 5.30
+total_consumed_unit: 3481
+minimum_charges: None
+surcharge: None
+excess_load: None
+capacitor_surcharge: None
+lpf_surcharge: 0.0
+debit: None
+credit: None
+arrear_count: 0.0
+arrear_interest: None
+supply_type: None
+bill_month: '9'
+CGST: None
+SGST: None
+meter_rent: 0
+state_gov_subsidy: 0.0
+security_deposit: None
+energy_due: None
+sub_total: 28378.38
+gross_total: 28378.38
+security_interest: None
+total_payable_after_due_date: 28378.38
+LPS_current_month: None
+other_charges: 0.0
+arrear_energy_charges: None
+arrear_other_charges: None
+arrear_electricity_duty: None
+arrear_surcharge: None
+refund_energy_charges: None
+refund_electricity_duty: None
+refund_surcharge: None
+sundry_energy_charges: None
+sundry_other_charges: None
+sundry_electricity_duty: None
+sundry_surcharge: None
+infra_cess: None
+additional_surcharge: None
+sundry_charges: None
+sundry_allowance: None
+voltage_surcharge: None
+bill_adjustment: 0.00
+miscellaneous: None
+MCB_rent: None
+service_rent: None
+energy_loss: None
+MC_tax: None
+fuel_cost_adjustment_charge: 8006.30
+electricity_charges: None
+subdivision: 'None'
+cowcess: None
+rental_other: None
+rental_SGST: None
+rental_CGST: None
+rental_total: None
+load_KW: 5.00
+installation_no: 'None'
+MVCA_charges: None
+wheel_charges: None
+PF_panel_charges: None
+TOD_tariff_EC: None
+current_interest: None
+tax: None
+tariff: 'NRGP'
+state_cess: None
+other_cess: None
+disconnection_bill: None
+actual_no_of_days: 0
+actual_demand_KW: None
+update_flag: 0
+meter_reading_mismatch: 'None'
+meter_change: '0'
+old_meter_no: 'None'
+old_meter_start_reading: 'None'
+old_meter_end_reading: 'None'
+old_meter_total_unit: 'None'
+EC_flag: 'None'
+unit_flag: 'None'
+category: 'None'
+load_type: 'KWH'
+KWH_KVAH: 'KWH'
+smart_meter_update_flag: 'None'
+avg_EB_hours: 'None'
+ACD_amount: None
+customer_charges: None
+trueup_charges: None
+interest_on_ED_tax: None
+water_conservation_cess: None
+ACDSurcharge: None
+Billing_Name: TOWER VISION INDIA PVT LTD
+BookFolioNo: 05700 0000
+Ward: None
+LoadFactorRebate: None
+ECSDiscount: None
+ERebate: None
+EarlyPaymentRebate: None
+LISIndicator: None
+PC_MRROUTE_SEQ: None
+BillingUnitCode: 00990200
+BankGuarantee: None
+DTC: 4/01/04/081
+ProcessingCycle: None
+FeederVoltage: None
+Green_energy_charges: None
+FPPCA: None
+FPPCA2: None
+FPPCA3: None
+DTRPensionSurcharge: None
+EnergyPensionSurcharge: None
+FPPCARefund: None
+AdjustAmt: None
+ASDInstallmentamt: None
+exec usp_AddUpdate_EBBill 60085,28378.38,'2025-09-15','2025-09-05',None,'None',28378.38,'EB_Bill/2025/Sep/ATGJBVN0385TVL-2025-09-05.pdf','None','None','36708609754',' AVON-5277691','None','5.00','2025-09-05','2025-09-05',40487,0,43968,0,3481,0,'None',15142.35,500.0 ,None,4729.73,None                            ,None,28378.38,0 ,28378.38,'None',None,None,0,'Survey No 128Plot no 8','None','None','None','MU','5.30',3481,None,None,None,None,0.0,None,None                            ,0.0,None,None,'9',None,None,0,0.0,None                            ,None,28378.38,28378.38,None,28378.38,None,0.0,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,0.00,None,None,None,None,None,8006.30,None,'None',None,None,None,None,None,5.00,'None',None,None,None,None,None,None,'NRGP',None,None,None,0,None,0,'None','0','None','None','None','None','None','None','None','KWH','KWH','None','None',None,None,None,None,None,None,'TOWER VISION INDIA PVT LTD','05700 0000','None','None',None,None,None,'None','None','00990200',None,'4/01/04/081','None','None',None,None,None,None,None,None,'None','None','None','None',None,None,None,None,None,None,None,None,None
+2 Bill already available into DB
+Bill already available into DB for the siteid  ATGJBVN0385TVL
+pgvcl\ATGJDDK0373TVL_2025-11-20.pdf
+'pages' argument isn't specified.Will extract only from page 1 by default.
+Consumer No.:  63621018760
+Bill Date:  2025-11-20
+consumer_no : 63621018760
+BillDate : 2025-11-20
+Account Id 63621018760 matched in db
+Download needed :  YES
+C:/Users/Avantika Gupta/Downloads/FolderParseTemp/pgvcl/ATGJDDK0373TVL-2025-11-20.pdf
+None
+https://telecomimages.s3.ap-south-1.amazonaws.com/EB_Bill/2025/Nov/ATGJDDK0373TVL-2025-11-20.pdf
+pdf type 0
+Consumer No.:  63621018760
+Bill No:  None
+Bill Date:  2025-11-20
+Due Date:  2025-12-01
+Tariff:  NRGP
+Load:  9.00
+End Reading:  51650
+Start Reading:  51650
+Fixed Charges:  450.0
+Energy Charges:  0.0
+Meter No.  GENUS-626146
+Adjustment Amount:  0.00  1580 0.00
+Theft Arrears:  0.0 MF Total
+Litgation Arrears:  None
+Fuel Charges:  0.0
+Electricity Duty: 0.0
+Current Bill: 450.0
+Total Payment After Due Date -1741.40
+Total Payment Before Due Date:  450.0
+GOv Subsidy:  0.0
+MF:  None
+Total Consumption:  0
+Max Demand: 9.00 0 0 L-I/2-060
+Minimum Charges:  None
+Reactive Charges: 0.0
+Fuse Charges:  0.0
+Other Charges:  0.0
+Address:  None
+Arrears : 2191.40
+Total Amoount:  None
+Meter Start reading date: 2025-10-16
+DB Billing_End_Date:  2025-10-16
+Bills Days: 35
+Bill Month : 1
+Billing Month 11
+'NoneType' object has no attribute 'append'
+'NoneType' object has no attribute 'append'
+'NoneType' object has no attribute 'append'
+'NoneType' object has no attribute 'append'
+'NoneType' object has no attribute 'append'
+Parsing Done Successfully
+site_id: 60087
+current_bill_amount: 450.0
+bill_due_date: '2025-12-01'
+bill_date: '2025-11-20'
+last_paid_amount: None
+last_paid_date: 'None'
+total_payable_amount: -1741.40
+path: 'EB_Bill/2025/Nov/ATGJDDK0373TVL-2025-11-20.pdf'
+book_no: 'None'
+division: 'None'
+consumer_id: '63621018760'
+meter_no: ' GENUS-626146'
+invoice_no: 'None'
+connected_load: '9.00'
+meter_reading_start_date: '2025-10-16'
+meter_reading_end_date: '2025-11-20'
+KWH_reading_old: 51650
+KVAH_reading_old: 0
+KWH_reading_new: 51650
+KVAH_reading_new: 0
+consumed_KWH: 0
+consumed_KVAH: 0
+disconnection_date: 'None'
+energy_charges: 0.0
+fixed_charges: 450.0
+demand_charges: None
+electricity_duty: 0.0
+total_arrear: 2191.40
+other_due: None
+rebate: 0
+receipt_no: 'None'
+multiplying_factor: None
+power_factor: None
+billing_month: 1
+address: 'AAKARNI NO. 120 HARIJANVAS'
+connection_no: 'None'
+kcc_no: 'None'
+sc_no: 'None'
+billing_type: 'MU'
+actual_demand: None
+total_consumed_unit: 0
+minimum_charges: None
+surcharge: None
+excess_load: None
+capacitor_surcharge: None
+lpf_surcharge: 0.0
+debit: None
+credit: None
+arrear_count: 0.0 MF Total
+arrear_interest: None
+supply_type: None
+bill_month: '11'
+CGST: None
+SGST: None
+meter_rent: 0
+state_gov_subsidy: 0.0
+security_deposit: None
+energy_due: None
+sub_total: 450.0
+gross_total: -1741.40
+security_interest: None
+total_payable_after_due_date: -1741.40
+LPS_current_month: None
+other_charges: 0.0
+arrear_energy_charges: None
+arrear_other_charges: None
+arrear_electricity_duty: None
+arrear_surcharge: None
+refund_energy_charges: None
+refund_electricity_duty: None
+refund_surcharge: None
+sundry_energy_charges: None
+sundry_other_charges: None
+sundry_electricity_duty: None
+sundry_surcharge: None
+infra_cess: None
+additional_surcharge: None
+sundry_charges: None
+sundry_allowance: None
+voltage_surcharge: None
+bill_adjustment: None
+miscellaneous: None
+MCB_rent: None
+service_rent: None
+energy_loss: None
+MC_tax: None
+fuel_cost_adjustment_charge: 0.0
+electricity_charges: None
+subdivision: 'None'
+cowcess: None
+rental_other: None
+rental_SGST: None
+rental_CGST: None
+rental_total: None
+load_KW: 9.00
+installation_no: 'None'
+MVCA_charges: None
+wheel_charges: None
+PF_panel_charges: None
+TOD_tariff_EC: None
+current_interest: None
+tax: None
+tariff: 'NRGP'
+state_cess: None
+other_cess: None
+disconnection_bill: None
+actual_no_of_days: 35
+actual_demand_KW: None
+update_flag: 0
+meter_reading_mismatch: 'None'
+meter_change: '0'
+old_meter_no: 'None'
+old_meter_start_reading: 'None'
+old_meter_end_reading: 'None'
+old_meter_total_unit: 'None'
+EC_flag: 'None'
+unit_flag: 'None'
+category: 'None'
+load_type: 'KWH'
+KWH_KVAH: 'KWH'
+smart_meter_update_flag: 'None'
+avg_EB_hours: 'None'
+ACD_amount: None
+customer_charges: None
+trueup_charges: None
+interest_on_ED_tax: None
+water_conservation_cess: None
+ACDSurcharge: None
+Billing_Name: TOWER VISION INDIA PVT. LTD
+BookFolioNo: 0011346070000
+Ward: None
+LoadFactorRebate: None
+ECSDiscount: None
+ERebate: None
+EarlyPaymentRebate: None
+LISIndicator: None
+PC_MRROUTE_SEQ: None
+BillingUnitCode: 00718900
+BankGuarantee: None
+DTC: 5/01/04/175
+ProcessingCycle: None
+FeederVoltage: None
+Green_energy_charges: None
+FPPCA: None
+FPPCA2: None
+FPPCA3: None
+DTRPensionSurcharge: None
+EnergyPensionSurcharge: None
+FPPCARefund: None
+AdjustAmt: None
+ASDInstallmentamt: None
+exec usp_AddUpdate_EBBill 60087,450.0,'2025-12-01','2025-11-20',None,'None',-1741.40,'EB_Bill/2025/Nov/ATGJDDK0373TVL-2025-11-20.pdf','None','None','63621018760',' GENUS-626146','None','9.00','2025-10-16','2025-11-20',51650,0,51650,0,0,0,'None',0.0,450.0 ,None,0.0,2191.40                            ,None,450.0,0 ,-1741.40,'None',None,None,1,'AAKARNI NO. 120 HARIJANVAS','None','None','None','MU','None',0,None,None,None,None,0.0,None,None                            ,0.0 MF Total,None,None,'11',None,None,0,0.0,None                            ,None,450.0,-1741.40,None,-1741.40,None,0.0,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,None,0.0,None,'None',None,None,None,None,None,9.00,'None',None,None,None,None,None,None,'NRGP',None,None,None,35,None,0,'None','0','None','None','None','None','None','None','None','KWH','KWH','None','None',None,None,None,None,None,None,'TOWER VISION INDIA PVT. LTD','0011346070000','None','None',None,None,None,'None','None','00718900',None,'5/01/04/175','None','None',None,None,None,None,None,None,'None','None','None','None',None,None,None,None,None,None,None,None,None
+error while adding it into db:
+(102, b"Incorrect syntax near 'MF'.DB-Lib error message 20018, severity 15:\nGeneral SQL Server error: Check messages from the SQL Server\n")
+0 Error while adding into DB
+D:\rpa\RPAEBBillingApi\rpaebbills\lib\QuerryManager.py:68: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  df = pd.read_sql(SQLCommand, db.conn)
+D:\rpa\RPAEBBillingApi\rpaebbills\lib\QuerryManager.py:68: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  df = pd.read_sql(SQLCommand, db.conn)
+DB Query Failed
+Billing details has not been saved into database of siteid  ATGJDDK0373TVL
+'DataFrame' object has no attribute 'append'
+2119
+C:/Users/Avantika Gupta/Downloads/FolderParseTemp/pgvcl : Deleted
+
+Process finished with exit code 0

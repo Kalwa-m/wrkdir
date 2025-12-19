@@ -1,0 +1,18 @@
+cd /tmp
+wget https://s3.amazonaws.com/amazoncloudwatch-agent/ubuntu/amd64/latest/amazon-cloudwatch-agent.deb
+sudo dpkg -i amazon-cloudwatch-agent.deb
+sudo apt -f install -y
+/opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl -h
+
+
+
+
+
+iam policy 
+
+
+
+sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-config-wizard
+
+
+sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl -a start
